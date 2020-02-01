@@ -1,3 +1,3 @@
 Welcome to the tokTales wiki!
 
-[Coming Soon]
+*[Coming Soon]*
