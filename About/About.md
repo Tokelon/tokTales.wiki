@@ -1,2 +1,2 @@
-* [Modules](./About-Modules)
-* [Technologies](./About-Technologies)
+* [Modules](About-Modules)
+* [Technologies](About-Technologies)
