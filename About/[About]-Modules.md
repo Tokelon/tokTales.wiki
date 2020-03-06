@@ -1,4 +1,3 @@
-# Engine Modules
 <!--- Remember to adjust for README and WIKI --->
 The engine is divided into modules: **Core**, **Desktop**, **Android**, etc.  
 Each module contains one or more libraries: `core-library` and `core-test` in Core, `desktop-library` and `desktop-test` in Desktop, and so on.

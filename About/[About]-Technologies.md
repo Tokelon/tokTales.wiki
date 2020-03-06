@@ -1,5 +1,3 @@
-## Technologies
-
 Below is a non-exhaustive list of the technologies used this project.  
 Transitive dependencies are not listed. Licenses are listed as applicable to the use cases of this project.
 
