@@ -8,7 +8,7 @@ Transitive dependencies are not listed. Licenses are listed as applicable to the
 | LWJGL | Java library that enables cross-platform access to popular native APIs | BSD 3-Clause | <https://www.lwjgl.org> |
 | Android SDK | Development tools for Android | License Agreement | <https://developer.android.com/> |
 | OpenGL | Cross-platform graphics API | - | <https://www.opengl.org> |
-| JOML | OpenGL Math Library | MIT | <https://github.com/JOML-CI/JOML> |
+| JOML | Java OpenGL Math Library | MIT | <https://github.com/JOML-CI/JOML> |
 | Guice | Dependency injection framework | Apache License 2.0 | <https://github.com/google/guice> |
 | SLF4J | Java logging API | MIT | <http://www.slf4j.org> |
 | Tiled Map Editor (Optional) | Level Editor | - | <https://www.mapeditor.org> |
