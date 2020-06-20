@@ -14,7 +14,7 @@
 
 ## Repositories
 
-- **[tokTales](https://github.com/Tokelon/tokTales)** - Engine source
+- **[tokTales](https://github.com/Tokelon/tokTales)** - Main source and wiki
 - **[tokTales-demos](https://github.com/Tokelon/tokTales-demos)** - Demo applications
 - **[tokTales-samples](https://github.com/Tokelon/tokTales-samples)** - Sample code
 - **[tokTales-templates](https://github.com/Tokelon/tokTales-templates)** - Template projects
