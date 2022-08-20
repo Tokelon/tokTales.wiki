@@ -42,3 +42,4 @@ See the sidebar for the full list.
 - [Home](Home)
 - [Resource Hub](Resources)
 - [About Section]([About])
+- [User Guide]([User-Guide])

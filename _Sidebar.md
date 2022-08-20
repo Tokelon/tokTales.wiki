@@ -5,3 +5,6 @@
   * [How to Use]([About]-How-to-Use)
   * [Modules]([About]-Modules)
   * [Technologies]([About]-Technologies)
+* [User Guide]([User-Guide])
+  * [Introduction]([User-Guide]-Introduction)
+  * [Launching]([User-Guide]-Launching)
